@@ -26,7 +26,7 @@ Newest first. Change the link to `archive/NNN-slug.md` when a task moves.
 
 | Number | Task | Status | Due |
 |---|---|---|---|
-| 005 | [To perform the analysis and reconfirm data and conclusion](005-final-check.md) | active | 2026-12-09 |
+| 005 | [To perform the analysis and reconfirm data and conclusion](archive/005-final-check.md) | done | 2026-12-09 |
 | 004 | [Measure peak height and width](archive/004-peak-measurement.md) | done | 2026-11-22 |
 | 003 | [Topic declaration](archive/003-topic-declaration.md) | done | 2026-11-08 |
 | 002 | [Copy the course environment](archive/002-environment.md) | done | 2026-11-01 |
