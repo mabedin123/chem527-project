@@ -40,3 +40,6 @@ Access date: 2026-11-08
 
 - Measured variable: 
 Measured variable is the intensity counts, the total ion current in counts. The peak height and width are dervied from this and used in the analysis. 
+
+- When a data such as the numerical amount of flagged peaks is highlighted by claude, but no where in this notebook is the number 17 or even the specific mention of 17 flagged peaks discussed, Claude should explain this 17 peaks in a more detailed manner and point to me which part of it is it from. The reason is because of the high volume of explainations and the data and graph rich from which this notebook is based.  
+
